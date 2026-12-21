@@ -2536,6 +2536,14 @@ function sendContact() {
   const topic = v('contact-topic') || 'General inquiry';
   const body = 'Name: ' + name + '\nEmail: ' + email + '\nI am a: ' + (v('contact-role') || 'not given') +
                '\nTopic: ' + topic + '\n\n' + v('contact-message');
+  // Google Ads conversion "Contact form sent - foundryonesciences.com".
+  // Fires once the name and email are in and the message is handed to the
+  // visitor's email app. It records the click, not that the email was sent.
+  // Only the topic is passed; the name, email and message are not.
+  if (typeof gtag === 'function') {
+    gtag('event', 'conversion', { send_to: 'AW-18617152917/EZDnCJnZpNEdEJXrrK1F' });
+    gtag('event', 'generate_lead', { topic: topic });
+  }
   window.location.href = 'mailto:fredcover@foundryonesciences.com?subject=' +
     encodeURIComponent('Website: ' + topic) + '&body=' + encodeURIComponent(body);
   status.style.color = 'var(--muted)';
