@@ -40,6 +40,53 @@
       "operatingSystem": "Web",
       "description": "A research tool at the patient level. For complex cases with several conditions at once, the MRS Engine reads the published research across specialties and returns a sourced Chart Note the physician marks and signs.",
       "publisher": { "@id": "https://foundryonesciences.com/#organization" }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://mymrsengine.com/#personal-report",
+      "name": "MRS Engine Personal Report",
+      "description": "Research on a patient's whole combination of conditions and medicines, ordered by the patient. Returns a plain-English summary for the patient, and a chart note and research report for their doctor.",
+      "brand": {
+        "@id": "https://foundryonesciences.com/#organization"
+      },
+      "url": "https://mymrsengine.com/",
+      "offers": {
+        "@type": "Offer",
+        "price": "69.95",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://mymrsengine.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://foundryonesciences.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Foundry One Sciences offer something for the general public?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The MRS Engine Personal Report is open to anyone, at mymrsengine.com. It is research on your whole combination of conditions and medicines, looked at together. You order it yourself. It costs $69.95 for one visit, with no subscription."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I get?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three things by email: a plain-English summary written for you, a chart note and a research report to take to your doctor, and follow-up questions you can ask about your own case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it replace my doctor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is research, not a diagnosis, and it does not tell you to start, stop or change any medicine. Use it with your physician's recommendations, never instead of them."
+          }
+        }
+      ]
     }
   ]
 }
@@ -1681,6 +1728,13 @@
 <style id="research-band">
   /* ─── RESEARCH PORTAL BAND ─── */
   #research-portal { padding: 7rem 0; border-top: 1px solid var(--border); }
+  #for-patients { padding: 7rem 0; border-top: 1px solid var(--border); }
+  .fp-lead { font-family: 'Crimson Pro', serif; font-size: 1.25rem; line-height: 1.7; color: rgba(245,242,236,0.88); max-width: 760px; margin-top: 1.2rem; }
+  .fp-faq { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 4rem; }
+  .fp-qa { border-top: 1px solid var(--gold); padding-top: 1.2rem; }
+  .fp-qa h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.45rem; line-height: 1.3; color: var(--white); }
+  .fp-qa p { margin-top: 0.8rem; font-family: 'Crimson Pro', serif; font-size: 1.08rem; line-height: 1.65; color: rgba(245,242,236,0.82); }
+  @media (max-width: 900px) { #for-patients { padding: 4.5rem 0; } .fp-faq { grid-template-columns: minmax(0, 1fr); margin-top: 2.6rem; } }
   .vault-band { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 3.5rem; align-items: center; }
   .vault-band-pic { display: block; border: 1px solid var(--border); background: var(--navy2); padding: 10px; transition: border-color 0.3s, transform 0.3s; }
   .vault-band-pic:hover { border-color: var(--gold); transform: translateY(-3px); }
@@ -1859,6 +1913,26 @@
       <a class="six-q-card reveal" href="research.html#who"><q>What is behind this cluster?</q><span class="who">For a public health office</span></a>
     </div>
     <p class="six-q-foot reveal">You open a case file with your question. The answer is a Dossier: a case file where every line is quoted from its source.</p>
+  </div>
+</section>
+
+<!-- ─── FOR PATIENTS ─── -->
+<section id="for-patients">
+  <div class="section-inner">
+    <div class="section-label reveal">For patients · mymrsengine.com</div>
+    <h2 class="section-title reveal">For the first time ever,<br><em>made available to you.</em></h2>
+    <div class="divider reveal"></div>
+    <p class="fp-lead reveal">The MRS Engine is research on a whole patient: every condition and every medicine, looked at together. It was built for physicians and research teams. Now anyone can order it for their own case, as the MRS Engine Personal Report.</p>
+    <p class="fp-lead reveal">You get a plain-English summary written for you, and a chart note and a research report to take to your doctor. $69.95, one visit, no subscription.</p>
+    <div class="vault-band-btns reveal">
+      <a class="btn-primary" href="https://mymrsengine.com">Go to mymrsengine.com</a>
+    </div>
+    <div class="fp-faq">
+      <div class="fp-qa reveal"><h3>Does Foundry One Sciences offer something for the general public?</h3><p>Yes. The MRS Engine Personal Report is open to anyone, at mymrsengine.com. It is research on your whole combination of conditions and medicines, looked at together. You order it yourself. It costs $69.95 for one visit, with no subscription.</p></div>
+      <div class="fp-qa reveal"><h3>What do I get?</h3><p>Three things by email: a plain-English summary written for you, a chart note and a research report to take to your doctor, and follow-up questions you can ask about your own case.</p></div>
+      <div class="fp-qa reveal"><h3>Does it replace my doctor?</h3><p>No. It is research, not a diagnosis, and it does not tell you to start, stop or change any medicine. Use it with your physician's recommendations, never instead of them.</p></div>
+    </div>
+    <p class="six-q-foot reveal">Use it with your doctor, never instead of your doctor.</p>
   </div>
 </section>
 
