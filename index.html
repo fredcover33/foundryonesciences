@@ -2655,9 +2655,9 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 </script>
 <dialog class="film-dialog" id="film-dialog" aria-label="The MRS Engine film">
-  <div class="film-bar"><span>The MRS Engine &middot; 27 seconds</span><button type="button" class="film-close" id="film-close">Close</button></div>
-  <video id="film-video" controls playsinline preload="none" poster="assets/mrs-engine-film-poster.jpg">
-    <source src="assets/mrs-engine-film.mp4" type="video/mp4">
+  <div class="film-bar"><span>The MRS Engine &middot; 60 seconds</span><button type="button" class="film-close" id="film-close">Close</button></div>
+  <video id="film-video" controls playsinline preload="none" poster="assets/mrs-engine-hub-film-poster.jpg">
+    <source src="assets/mrs-engine-hub-film.mp4" type="video/mp4">
   </video>
 </dialog>
 <script>
@@ -2667,11 +2667,11 @@ window.addEventListener('scroll', () => {
   var open = document.getElementById('film-open');
   var close = document.getElementById('film-close');
   if (!dlg || !vid || !open || !close || typeof dlg.showModal !== 'function') {
-    if (open) { open.addEventListener('click', function () { window.location.href = 'assets/mrs-engine-film.mp4'; }); }
+    if (open) { open.addEventListener('click', function () { window.location.href = 'assets/mrs-engine-hub-film.mp4'; }); }
     return;
   }
   function track(name) {
-    if (typeof gtag === 'function') { gtag('event', name, { film: 'mrs-engine' }); }
+    if (typeof gtag === 'function') { gtag('event', name, { film: 'mrs-engine-hub' }); }
   }
   open.addEventListener('click', function () {
     track('film_open');
